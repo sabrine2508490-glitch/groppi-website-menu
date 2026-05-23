@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Groppi Café | Luxury Vintage Cairo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Cormorant Garamond', serif;
+background:#f4eee3;
+color:#222;
+line-height:1.7;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px 60px;
+color:white;
+}
+
+.logo{
+font-size:2.7rem;
+font-weight:700;
+letter-spacing:5px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:1.1rem;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#c8a45d;
+}
+
+.hero-content{
+flex:1;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content h1{
+font-size:5rem;
+max-width:900px;
+}
+
+.hero-content p{
+font-size:1.5rem;
+margin-top:20px;
+max-width:800px;
+}
+
+.btn{
+margin-top:35px;
+padding:16px 34px;
+background:#b7925f;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:1.1rem;
+display:inline-block;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#8f6d40;
+}
+
+section{
+padding:100px 20px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+font-size:3.2rem;
+text-align:center;
+margin-bottom:60px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+height:550px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.about-text p{
+font-size:1.3rem;
+margin-bottom:25px;
+}
+
+.dark{
+background:#1b1713;
+color:white;
+}
+
+.timeline{
+max-width:900px;
+margin:auto;
+}
+
+.timeline-item{
+border-left:3px solid #c8a45d;
+padding-left:25px;
+margin-bottom:40px;
+}
+
+.timeline-item h3{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.highlight{
+background:#b7925f;
+padding:25px;
+border-radius:15px;
+margin-top:40px;
+font-size:1.3rem;
+}
+
+.menu-grid,
+.gallery-grid,
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:35px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 35px rgba(0,0,0,0.12);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:18px;
+}
+
+.card h3{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.gallery-grid img{
+width:100%;
+height:340px;
+object-fit:cover;
+border-radius:18px;
+transition:0.3s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.03);
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:16px;
+border:none;
+border-radius:10px;
+font-size:1rem;
+}
+
+textarea{
+height:160px;
+}
+
+.contact-info{
+font-size:1.3rem;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+font-size:1.1rem;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:20px;
+padding:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content h1{
+font-size:3rem;
+}
+
+.about,
+.contact{
+grid-template-columns:1fr;
+}
+
+.section-title{
+font-size:2.4rem;
+}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav>
+<div class="logo">GROPPI</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#history">History</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<div class="hero-content">
+<h1>The Timeless Luxury of Groppi Cairo</h1>
+<p>
+A legendary café where vintage European elegance meets the soul of Downtown Cairo.
+</p>
+<a class="btn" href="#menu">Explore The Experience</a>
+</div>
+</header>
+<section id="about">
+<div class="container about">
+<img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<div class="about-text">
+<h2 class="section-title">About Groppi</h2>
+<p>
+Founded in 1891 by Swiss chocolatier Giacomo Groppi, Groppi Café became one of Cairo's most iconic destinations.
+</p>
+<p>
+The café introduced European pastries, chocolates, desserts, and luxury dining experiences to Egypt during Cairo's golden age.
+</p>
+<p>
+Located in Downtown Cairo on Adly Street, Groppi welcomed royalty, politicians, artists, and intellectuals for generations.
+</p>
+<p>
+Today, Groppi remains a symbol of elegance, nostalgia, and timeless Cairo luxury.
+</p>
+</div>
+</div>
+</section>
+<section class="dark" id="history">
+<div class="container">
+<h2 class="section-title">History &amp; Legacy</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>1891</h3>
+<p>Groppi Café was founded in Downtown Cairo by Giacomo Groppi.</p>
+</div>
+<div class="timeline-item">
+<h3>1920s–1940s</h3>
+<p>The café became one of the most luxurious social destinations in Egypt.</p>
+</div>
+<div class="timeline-item">
+<h3>Golden Era</h3>
+<p>Artists, politicians, intellectuals, and elites gathered at Groppi during Cairo's cultural peak.</p>
+</div>
+<div class="timeline-item">
+<h3>Modern Challenges</h3>
+<p>Competition, changing trends, and limited modernization affected Groppi's popularity.</p>
+</div>
+</div>
+<div class="highlight">
+Despite modern challenges, Groppi still represents the elegance and memory of historic Cairo.
+</div>
+</div>
+</section>
+<section id="menu">
+<div class="container">
+<h2 class="section-title">Luxury Menu</h2>
+<div class="menu-grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Artisan Bread Selection</h3>
+<p>Freshly baked rustic European bread assortment.</p>
+<strong>120 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Coffee Pour</h3>
+<p>Freshly brewed signature café coffee served hot.</p>
+<strong>95 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Chocolate Cake</h3>
+<p>Rich chocolate layered cake inspired by classic patisserie desserts.</p>
+<strong>160 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>French Pastries</h3>
+<p>Fresh baked pain au chocolat and classic French pastries.</p>
+<strong>180 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Chocolate Dessert</h3>
+<p>Luxury chocolate dessert topped with colorful sprinkles.</p>
+<strong>130 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Gourmet Breakfast</h3>
+<p>Traditional European breakfast platter with artisan selections.</p>
+<strong>240 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Ice Cream Sundae</h3>
+<p>Classic ice cream dessert topped with colorful candy sprinkles.</p>
+<strong>110 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Pasta</h3>
+<p>Freshly prepared pasta served with a rich and flavorful signature sauce.</p>
+<strong>175 EGP</strong>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<h3>Cookies</h3>
+<p>Freshly baked cookies with a buttery texture and classic sweet flavor.</p>
+<strong>105 EGP</strong>
+</div>
+</div>
+</div>
+</section>
+<section class="dark" id="gallery">
+<div class="container">
+<h2 class="section-title">Gallery</h2>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"/>
+</div>
+</div>
+</section>
+<section id="reviews">
+<div class="container">
+<h2 class="section-title">Customer Reviews</h2>
+<div class="review-grid">
+<div class="card">
+<h3>★★★★★</h3>
+<p>"A beautiful experience that feels like stepping into vintage Cairo."</p>
+</div>
+<div class="card">
+<h3>★★★★★</h3>
+<p>"Elegant atmosphere, incredible pastries, and timeless luxury."</p>
+</div>
+<div class="card">
+<h3>★★★★★</h3>
+<p>"One of the most historic cafés in Egypt. Truly unforgettable."</p>
+</div>
+</div>
+</div>
+</section>
+<section class="dark" id="contact">
+<div class="container">
+<h2 class="section-title">Reservations &amp; Contact</h2>
+<div class="contact">
+<form>
+<input placeholder="Full Name" type="text"/>
+<input placeholder="Email Address" type="email"/>
+<input placeholder="Reservation Date" type="text"/>
+<textarea placeholder="Your Message"></textarea>
+<button class="btn">Reserve Now</button>
+</form>
+<div class="contact-info">
+<p><strong>Location:</strong> Downtown Cairo, Egypt</p>
+<p><strong>Instagram:</strong> @groppicairo</p>
+<p><strong>Phone:</strong> +20 100 000 0000</p>
+<br/>
+<p>
+Experience timeless luxury inspired by Cairo's golden age.
+</p>
+</div>
+</div>
+</div>
+</section>
+<footer>
+Groppi Café — Luxury Vintage Experience
+</footer>
+</body>
+</html>
